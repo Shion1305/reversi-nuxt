@@ -21,6 +21,6 @@
     "firebase": "^10.9.0",
     "firebase-admin": "^11.6.0",
     "jsonwebtoken": "^9.0.0",
-    "sass": "^1.62.0"
+    "sass": "^2.0.0"
   }
 }
